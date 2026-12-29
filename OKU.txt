@@ -1,0 +1,3 @@
+Web ciktisi bu klasore gelecek.
+Godot'da: Proje > Disa Aktar > Web > Projeyi Disa Aktar
+Sonra bu klasordeki dosyalari zip'leyip itch.io'ya yukle.
